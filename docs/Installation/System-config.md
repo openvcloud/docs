@@ -238,6 +238,7 @@ environment:
       defense: cert01
   password: 'tester'
   type: small
+  public_vm_console: false # opt-in; when true the VM console (noVNC) is served directly on the public IP instead of being proxied. Defaults to false.
 ```
 
 <a id="certificates"></a>
